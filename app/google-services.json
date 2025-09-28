@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "952175971360",
+    "project_id": "culture-closet-4ba87",
+    "storage_bucket": "culture-closet-4ba87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952175971360:android:db19c91168a3d7bec84045",
+        "android_client_info": {
+          "package_name": "ca.culturecloset.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtBzpWzYuTO_HKuBbNRoDzXUwd0fYrpa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

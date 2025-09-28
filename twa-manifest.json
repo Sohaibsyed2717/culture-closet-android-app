@@ -1,0 +1,49 @@
+{
+  "packageId": "ca.culturecloset.www.twa",
+  "host": "www.culturecloset.ca",
+  "name": "Culture Closet",
+  "launcherName": "CulturCloset",
+  "display": "standalone",
+  "themeColor": "#334155",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#5A2640",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://www.culturecloset.ca/lovable-uploads/5324b5d5-043b-44d5-98a6-1c3262a4ccfd.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "/Users/sohai/android.keystore",
+    "alias": "no"
+  },
+  "appVersionName": "1",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://www.culturecloset.ca/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://www.culturecloset.ca/",
+  "minSdkVersion": 21,
+  "orientation": "portrait-primary",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "appVersion": "1"
+}

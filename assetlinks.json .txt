@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "ca.culturecloset.app",
+    "sha256_cert_fingerprints": [
+      "19:42:55:30:C1:E9:0E:48:3C:27:8A:56:02:AC:79:7B:39:AA:7D:65:E7:CB:D7:7F:D0:D2:03:D4:55:1E:AE:89"
+    ]
+  }
+}]
